@@ -1,0 +1,9 @@
+{
+  "source": "spacewerx",
+  "fetch_method": "playwright",
+  "source_url": "https://spacewerx.us/",
+  "external_id": null,
+  "content_type": "html",
+  "raw_content": "<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=\"#000000\" bgcolor=\"#ffffff\">\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</p></h2>\n<h2></h2>\n\n</body></html>",
+  "fetched_at": "2026-12-18T07:15:09.885504Z"
+}
