@@ -142,7 +142,7 @@
   },
   {
     "externalKey": "diu:autonomous-warfareprize-challenge-drone-dominance-swarmforge-gauntlet-iiiclosing",
-    "rawDocumentPath": "data/raw/diu/59c565efe429de04.json",
+    "rawDocumentPath": "data/raw/diu/8151401c80005411.json",
     "source": "diu",
     "name": "Autonomous WarfarePrize Challenge Drone Dominance: SwarmForge- Gauntlet IIIClosing: 2027-01-11 23:59:59 US/Eastern Time\u219702",
     "objective": "The Swarm Forge Prize Challenge seeks to identify swarm autonomy software solutions for low-cost, short-range one-way attack (OWA) multi-rotor drones. For this challenge, a swarm is defined as cooperative multi-drone behavior where distributed coordination enhances mission execution, resilience, or operator efficiency where it helps, rather than adding unneeded complexity. \u201cReady-now\u201d autonomy that can be fielded immediately is preferred over advanced autonomy that remains in development. OWA drones are expended on every mission, so we are interested in non-exquisite solutions that run on minimal compute and low-bandwidth communication. Swarm software must also be able to support a variety of platforms and should not be tied to a single airframe, supporting the broader goal of separating drone hardware from drone software within the autonomy stack. Starting with this prize challenge, Swarm Forge execution is directly integrated with the Drone Dominance Program (DDP) Short Range Strike (SRS) program. Drone Dominance launched as a Secretary of War initiative and is now owned by the Direct Reporting Portfolio Manager (DRPM) for unmanned offensive and defensive systems (DRPM-UxS). Approximately 15 software companies will be selected to integrate their software onto DDP-provided drones and compete at Gauntlet III in late March 2027. Applicants will need to establish business-to-business (B2B) arrangements with official DDP Gauntlet I or Gauntlet II drone winners. Approximately fiv",
@@ -156,12 +156,12 @@
     "fitLevel": "Review",
     "matchSource": "keyword",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-24",
+    "lastSeen": "2026-12-25",
     "archived": false
   },
   {
     "externalKey": "diu:autonomous-warfaredrone-dominance-high-speed-interceptclosing-2027-01-22-23-59-5",
-    "rawDocumentPath": "data/raw/diu/6df2396e067bb65a.json",
+    "rawDocumentPath": "data/raw/diu/d1b324d372d31a1f.json",
     "source": "diu",
     "name": "Autonomous WarfareDrone Dominance - High Speed InterceptClosing: 2027-01-22 23:59:59 US/Eastern Time\u219701",
     "objective": "U.S forces face a growing threat to strategic ground assets from low-cost turbojet-class one-way attack (OWA) systems flying at high subsonic speeds in excess of 500-600 km/h and altitudes up to 30,000 ft. U.S. forces require affordable interceptors capable of defeating these high-speed threats. The Drone Dominance, High Speed Intercept Prize Challenge, led by DIU in partnership with DRPM UxS, JIATF-401, U.S. Army PAE Fires, USAF and Combatant Commands, seeks mature (TRL 7+), affordable interceptor systems capable of defeating high-speed OWA unmanned aerial systems delivered by teams capable of iterating quickly to respond to the evolving battlespace. For the first Gauntlet in the series, the Department of War (DoW) intends to award a cash prize up to $300,000 per solution for companies that are selected and complete all test cards at the Gauntlet. Gauntlet 1 will focus on surface-to-air launched kinetic cUAS effectors performing point and area defense. Solutions should demonstrate and enable a credible balance of affordability, effectiveness, magazine depth, and operational resilience. The DoW intends to issue follow-on Prototype Other Transactions (OTs) to top-performing solutions to deliver up to 2,500 all-up-rounds (AUR) to operational end-users for further evaluation and employment. The OT awards will qualify, integrate, and deliver test interceptor rounds, along with associated launch and fire-control kits. Priced options will allow continuous prototype deliveries for s",
@@ -175,7 +175,7 @@
     "fitLevel": "Review",
     "matchSource": "keyword",
     "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24",
+    "lastSeen": "2026-12-25",
     "archived": false
   }
 ]
